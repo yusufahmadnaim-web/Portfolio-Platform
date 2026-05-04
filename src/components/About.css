@@ -1,0 +1,28 @@
+.about {
+  padding: 4rem 2rem;
+  text-align: center;
+  transition: background 0.3s;
+}
+
+body.light .about {
+  background: #f4f4f4;
+}
+
+body.dark .about {
+  background: #1e1e1e;
+}
+
+.about h2 {
+  margin-bottom: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about {
+    padding: 2rem 1rem;
+  }
+
+  .about h2 {
+    font-size: 1.5rem;
+  }
+}

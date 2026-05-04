@@ -1,0 +1,33 @@
+/* Global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.light {
+  background: #fff;
+  color: #333;
+}
+
+body.dark {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+section {
+  margin-top: 80px; /* Account for fixed header */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  section {
+    margin-top: 120px; /* Adjust for stacked header */
+  }
+}
